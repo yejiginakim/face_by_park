@@ -1,0 +1,18 @@
+streamlit==1.38.0
+numpy==1.24.3
+pandas==2.2.2
+pillow==10.4.0
+
+# OpenCV는 반드시 headless (GUI 없음)
+opencv-python-headless==4.10.0.84
+
+# MediaPipe (이 버전이 Linux/Cloud에서 안정적)
+mediapipe==0.10.21
+protobuf==4.25.3
+
+# Torch (CPU 전용; Cloud는 GPU 없음)
+torch==2.3.1
+torchvision==0.18.1
+
+typing_extensions>=4.12.2
+requests>=2.32.3
