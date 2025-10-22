@@ -13,7 +13,7 @@ import torch
 from PIL import Image
 
 # OpenCV / MediaPipe (가상 착용용)
-import cv2
+
 import mediapipe as mp
 
 from reco_overlay import compose_from_catalog  # ★ 추가
